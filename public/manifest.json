@@ -1,0 +1,47 @@
+{
+  "name": "河洛文明 · 木子木每",
+  "short_name": "河洛文明",
+  "description": "传承华夏文明，融合智能科技，探索河洛文化的智慧与魅力",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "文化百科",
+      "short_name": "百科",
+      "description": "浏览文化百科内容",
+      "url": "/encyclopedia",
+      "icons": [{ "src": "/icon-encyclopedia.png", "sizes": "192x192" }]
+    },
+    {
+      "name": "社区",
+      "short_name": "社区",
+      "description": "参与社区讨论",
+      "url": "/community",
+      "icons": [{ "src": "/icon-community.png", "sizes": "192x192" }]
+    }
+  ],
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "orientation": "portrait",
+  "categories": ["education", "culture", "art"]
+}
